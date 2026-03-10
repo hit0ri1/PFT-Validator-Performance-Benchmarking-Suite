@@ -1,0 +1,128 @@
+{
+  "schema_version": "pf-benchmark-report-v1",
+  "report_id": "bench-1731574961",
+  "node_id": "pf1val_testnet_local",
+  "moniker": "local-testnet-node",
+  "network": "postfiat-testnet-1",
+  "version": "v0.1.0-testnet",
+  "run_at": "2025-11-14T09:22:41Z",
+
+  "unl_scores": {
+    "composite_score": 0.7843,
+    "sync_latency_score": 0.8261,
+    "ledger_close_score": 0.7510,
+    "peer_stability_score": 0.7762,
+    "scoring_weights": {
+      "sync_latency": 0.30,
+      "ledger_close": 0.40,
+      "peer_stability": 0.30
+    }
+  },
+
+  "benchmarks": {
+    "block_sync_latency": {
+      "probe_count": 10,
+      "successful_probes": 10,
+      "min_ms": 28.441,
+      "max_ms": 312.887,
+      "mean_ms": 67.334,
+      "median_ms": 48.219,
+      "p95_ms": 289.112,
+      "p99_ms": 309.440,
+      "stddev_ms": 84.762,
+      "is_syncing": false,
+      "current_height": 1000412,
+      "source": "simulated"
+    },
+    "ledger_close_times": {
+      "sample_count": 20,
+      "sample_window_secs": 30,
+      "min_close_ms": 5821.34,
+      "max_close_ms": 11203.77,
+      "mean_close_ms": 6734.18,
+      "median_close_ms": 6512.90,
+      "p95_close_ms": 10441.55,
+      "stddev_close_ms": 1187.43,
+      "mean_tx_per_ledger": 47.3,
+      "estimated_tps": 7.03,
+      "source": "simulated"
+    },
+    "peer_stability": {
+      "total_peers": 6,
+      "outbound_peers": 4,
+      "inbound_peers": 2,
+      "persistent_peers": 4,
+      "min_latency_ms": 33.12,
+      "max_latency_ms": 418.73,
+      "mean_latency_ms": 129.44,
+      "median_latency_ms": 52.81,
+      "p95_latency_ms": 397.21,
+      "high_latency_peers": 1,
+      "peer_ids": [
+        "pf1val_a1b2c3",
+        "pf1val_b2c3d4",
+        "pf1val_c3d4e5",
+        "pf1val_d4e5f6",
+        "pf1val_e5f6a1",
+        "pf1val_f6a1b2"
+      ],
+      "source": "simulated"
+    }
+  },
+
+  "samples": {
+    "sync_latency": [
+      { "block_height": 1000412, "latency_ms": 43.21, "is_syncing": false, "block_time_iso": "2025-11-14T09:22:35Z" },
+      { "block_height": 1000411, "latency_ms": 51.07, "is_syncing": false, "block_time_iso": "2025-11-14T09:22:29Z" },
+      { "block_height": 1000410, "latency_ms": 38.94, "is_syncing": false, "block_time_iso": "2025-11-14T09:22:22Z" },
+      { "block_height": 1000409, "latency_ms": 289.11, "is_syncing": false, "block_time_iso": "2025-11-14T09:22:16Z" },
+      { "block_height": 1000408, "latency_ms": 46.33, "is_syncing": false, "block_time_iso": "2025-11-14T09:22:10Z" }
+    ],
+    "ledger_close": [
+      { "ledger_seq": 1000412, "close_duration_ms": 6341.22, "tx_count": 53, "validator_set_size": 8, "close_time_iso": "2025-11-14T09:22:41Z" },
+      { "ledger_seq": 1000411, "close_duration_ms": 6729.81, "tx_count": 41, "validator_set_size": 8, "close_time_iso": "2025-11-14T09:22:35Z" },
+      { "ledger_seq": 1000410, "close_duration_ms": 11203.77, "tx_count": 38, "validator_set_size": 8, "close_time_iso": "2025-11-14T09:22:29Z" },
+      { "ledger_seq": 1000409, "close_duration_ms": 6184.50, "tx_count": 61, "validator_set_size": 8, "close_time_iso": "2025-11-14T09:22:22Z" },
+      { "ledger_seq": 1000408, "close_duration_ms": 6902.14, "tx_count": 44, "validator_set_size": 8, "close_time_iso": "2025-11-14T09:22:16Z" }
+    ],
+    "peer_snapshot": [
+      { "peer_id": "pf1val_a1b2c3", "moniker": "cosmos-station",  "address": "10.0.0.12:26656", "latency_ms": 33.12, "is_outbound": true,  "is_persistent": true,  "send_bytes": 2341872, "recv_bytes": 1987341 },
+      { "peer_id": "pf1val_b2c3d4", "moniker": "figment-pf",      "address": "10.0.0.47:26656", "latency_ms": 45.71, "is_outbound": true,  "is_persistent": true,  "send_bytes": 3102984, "recv_bytes": 2841233 },
+      { "peer_id": "pf1val_c3d4e5", "moniker": "chorus-one",      "address": "10.0.0.83:26656", "latency_ms": 418.73,"is_outbound": false, "is_persistent": false, "send_bytes":  412871, "recv_bytes":  398221 },
+      { "peer_id": "pf1val_d4e5f6", "moniker": "everstake-pf",    "address": "10.0.0.61:26656", "latency_ms": 59.44, "is_outbound": true,  "is_persistent": true,  "send_bytes": 1892341, "recv_bytes": 1741092 },
+      { "peer_id": "pf1val_e5f6a1", "moniker": "p2p-validator",   "address": "10.0.0.29:26656", "latency_ms": 214.87,"is_outbound": false, "is_persistent": false, "send_bytes":  892311, "recv_bytes":  801234 },
+      { "peer_id": "pf1val_f6a1b2", "moniker": "stakefish",       "address": "10.0.0.94:26656", "latency_ms": 50.23, "is_outbound": true,  "is_persistent": true,  "send_bytes": 2711234, "recv_bytes": 2541872 }
+    ]
+  },
+
+  "dashboard_compat": {
+    "schema_version": "pf-validator-metrics-v1",
+    "node_id": "pf1val_testnet_local",
+    "moniker": "local-testnet-node",
+    "network": "postfiat-testnet-1",
+    "version": "v0.1.0-testnet",
+    "sampled_at": "2025-11-14T09:22:41Z",
+    "uptime_pct": 100.0,
+    "latency_ms": 48.219,
+    "missed_blocks": 0,
+    "total_blocks": 10,
+    "consensus_participation_pct": 77.62,
+    "last_vote_height": 1000412,
+    "current_height": 1000412,
+    "is_jailed": false,
+    "is_syncing": false,
+    "voting_power": 0,
+    "peer_count": 6,
+    "extra": {
+      "benchmark_composite_score": 0.7843,
+      "p95_sync_latency_ms": 289.112,
+      "p95_ledger_close_ms": 10441.55,
+      "p95_peer_latency_ms": 397.21,
+      "data_sources": {
+        "sync": "simulated",
+        "ledger": "simulated",
+        "peers": "simulated"
+      }
+    }
+  }
+}
